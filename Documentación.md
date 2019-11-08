@@ -7,6 +7,30 @@
 
 ### Lista de features e historias de usuario identificados de la especificación.
 
+Yo como administrador quiero que el DockerFile de MySQL debe de especificar un script para ejecutar los DDLs para crear la estructura de la base de datos.
+
+Yo como administrador quiero que DockerHub provea las imágenes de MySQL y Liberty para tener una aplicación eficiente.
+
+Yo como administrador quiero que  FileStorage API se componga de dos componentes: la base de daots y el Liberty que se ejecuta para el API de Java para tener una aplicación conformada de manera correcta.
+
+Yo como administrador quiero que el componente de FileSotorage API sea un microservicio que interactúa con un motor de bases de datos MySQL para un optimo almacenamiento de los datos.
+
+Yo como administrador quiero que la compresión del stream de datos sea realizada con por el algoritmo de Huffman para la compresion sin perdida de datos.
+
+Yo como administrador quiero que el microservicio de compresión se le envié un stream de datos para que lo retorne comprimido.
+
+Yo como usuario quiero que el microservicio de compresión se ejecute en un Spring Boot para que se utilice la mínima cantidad de recursos.
+
+Yo como administrador quiero que la aplicación web se comunique con el componente de autorización y autenticación por HTTP para que sea una aplicación segura.
+
+Yo como administrador quiero que el componente de autenticación y autorización se alimente de un XML con los usuario y sus permisos para almacenar los datos de forma legible.
+
+Yo como administrador quiero que el componente de autenticacion y autorización sea un REST API que se ejecuta en NodeJS.
+
+Yo como administrador quiero que la interfaz gráfica se utilice los componentes de material UI de Google para React.
+
+
+
 ### Distribución de historias de usuario por criticalidad.
 
 ### Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental.
