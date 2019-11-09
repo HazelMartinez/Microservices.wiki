@@ -15,7 +15,7 @@ Yo como administrador quiero que  FileStorage API se componga de dos componentes
 
 Yo como administrador quiero que el componente de FileSotorage API sea un microservicio que interactúa con un motor de bases de datos MySQL para un optimo almacenamiento de los datos.
 
-Yo como administrador quiero que la compresión del stream de datos sea realizada con por el algoritmo de Huffman para la compresion sin perdida de datos.
+Yo como administrador quiero que la compresión del stream de datos sea realizada con por el algoritmo de Huffman para la compresión sin perdida de datos.
 
 Yo como administrador quiero que el microservicio de compresión se le envié un stream de datos para que lo retorne comprimido.
 
@@ -27,7 +27,29 @@ Yo como administrador quiero que el componente de autenticación y autorización
 
 Yo como administrador quiero que el componente de autenticacion y autorización sea un REST API que se ejecuta en NodeJS.
 
-Yo como administrador quiero que la interfaz gráfica se utilice los componentes de material UI de Google para React.
+Yo como administrador quiero que la interfaz gráfica se utilice los componentes de material UI de Google para React para que se vea agradable.
+
+Yo como usuario quiero que el archivo se comprima con el microservicio de compresión para hacer un correcto uso de memoria.
+
+Yo como usuario quiero que el archivo se guarde con su metadata en la base de datos para que los datos permanezcan en la aplicación.
+
+Yo como administrador quiero que solo los usuarios que tengan permisos puedan subir archivos para tener una mejor experiencia de usuario.
+
+Yo como administrador quiero un sistema de login para los usuarios para tener una buena experiencia de usuario.
+
+Yo como administrador quiero un componente de autorización y autenticación para darle una aplicación segura al usuario.
+
+Yo como usuario quiero que la metadata contenga: nombre, descripción, fecha de creación, ultima actualización y usuario que lo crea para que los datos sean guardados de manera ordenada y con su respectiva información
+
+Yo como usuario quiero descargar archivos con su metadata
+
+Yo como usuario quiero subir archivos con su metadata
+
+Yo como usuario quiero una tabla donde se visualicen los archivos almacenados en la base de datos para como usuario poder visualizar lo que he almacenado
+
+Yo como usuario quiero que la aplicacion web sea escrita en React JS  para enviar solicitudes al servidor.
+
+Yo como usuario quiero que el web application sea con Apache Httpd para interactuar con las solicitudes del cliente
 
 
 
