@@ -107,16 +107,50 @@ Yo como administrador quiero que la aplicación web se comunique con el componen
 
 Yo como administrador quiero que FileStorage API se componga de dos componentes: la base de daots y el Liberty que se ejecuta para el API de Java para tener una aplicación conformada de manera correcta.
 
-Yo como administrador quiero que el DockerFile de MySQL debe de especificar un script para ejecutar los DDLs para crear la estructura de la base de datos
+Yo como administrador quiero que el DockerFile de MySQL debe de especificar un script para ejecutar los DDLs para crear la estructura de la base de datos.
 
 
+## Descomposición de cada user story en tareas.
 
+## Asignación de tareas a cada miembro del equipo.
 
+### Gabriel
 
-### Descomposición de cada user story en tareas.
+Yo como administrador quiero que el web application sea con Apache Httpd para interactuar con las solicitudes del cliente.
 
-### Asignación de tareas a cada miembro del equipo.
+Yo como usuario quiero que la metadata contenga: nombre, descripción, fecha de creación, ultima actualización y usuario que lo crea para que los datos sean guardados de manera ordenada y con su respectiva información.
 
+Yo como administrador quiero un sistema de login para los usuarios para tener una buena experiencia de usuario VISUAL.
+
+Yo como administrador quiero que la interfaz gráfica se utilice los componentes de material UI de Google para React.
+
+Yo como usuario quiero que el microservicio de compresión se ejecute en un Spring Boot para que se utilice la mínima cantidad de recursos.
+
+Yo como administrador quiero que el microservicio de compresión se le envié un stream de datos para que lo retorne comprimido.
+
+Yo como administrador quiero que la compresión del stream de datos sea realizada con por el algoritmo de Huffman para la compresión sin perdida de datos. 
+
+### Jonathan
+
+Yo como administrador quiero que DockerHub provea las imágenes de MySQL y Liberty para tener una aplicación eficiente.
+
+Yo como administrador quiero que FileStorage API se componga de dos componentes: la base de daots y el Liberty que se ejecuta para el API de Java para tener una aplicación conformada de manera correcta.
+
+Yo como administrador quiero que el componente de FileSotorage API sea un microservicio que interactúa con un motor de bases de datos MySQL para un optimo almacenamiento de los datos.
+
+### Hazel
+
+Yo como usuario quiero una tabla donde se visualicen los archivos almacenados en la base de datos para como usuario poder visualizar lo que he almacenado.
+
+Yo como administrador quiero un componente de autorización y autenticación para darle una aplicación segura al usuario.
+
+Yo como administrador quiero que el componente de autenticacion y autorización sea un REST API que se ejecuta en NodeJS.
+
+Yo como administrador quiero que el componente de autenticación y autorización se alimente de un XML con los usuario y sus permisos para almacenar los datos de forma legible.
+
+Yo como administrador quiero que la aplicación web se comunique con el componente de autorización y autenticación por HTTP para que sea una aplicación segura. 
+
+Yo como administrador quiero que el DockerFile de MySQL debe de especificar un script para ejecutar los DDLs para crear la estructura de la base de datos 
 
 # Diseño
 
@@ -125,6 +159,7 @@ Yo como administrador quiero que el DockerFile de MySQL debe de especificar un s
 ## Diagrama de clases
 
 ## Diagrama de arquitectura
+![](https://github.com/HazelMartinez/Microservices/blob/master/node_course/Imagenes%20Documentacion/Diagrama%20arqu%20(2).png)
 
 # Implementación
 
