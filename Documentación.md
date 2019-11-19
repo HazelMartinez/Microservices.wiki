@@ -118,8 +118,6 @@ Yo como administrador quiero que el DockerFile de MySQL debe de especificar un s
 
 Yo como administrador quiero que el web application sea con Apache Httpd para interactuar con las solicitudes del cliente.
 
-Yo como usuario quiero que la metadata contenga: nombre, descripción, fecha de creación, ultima actualización y usuario que lo crea para que los datos sean guardados de manera ordenada y con su respectiva información.
-
 Yo como administrador quiero un sistema de login para los usuarios para tener una buena experiencia de usuario VISUAL.
 
 Yo como administrador quiero que la interfaz gráfica se utilice los componentes de material UI de Google para React.
@@ -137,6 +135,18 @@ Yo como administrador quiero que DockerHub provea las imágenes de MySQL y Liber
 Yo como administrador quiero que FileStorage API se componga de dos componentes: la base de daots y el Liberty que se ejecuta para el API de Java para tener una aplicación conformada de manera correcta.
 
 Yo como administrador quiero que el componente de FileSotorage API sea un microservicio que interactúa con un motor de bases de datos MySQL para un optimo almacenamiento de los datos.
+
+### Gabriel & Jonathan 
+
+Yo como usuario quiero subir archivos con su metadata
+
+Yo como usuario quiero descargar archivos con su metadata
+
+Yo como usuario quiero que la metadata contenga: nombre, descripción, fecha de creación, ultima actualización y usuario que lo crea para que los datos sean guardados de manera ordenada y con su respectiva información.
+
+Yo como administrador quiero que solo los usuarios que tengan permisos puedan subir archivos para tener una mejor experiencia de usuario.
+
+Yo como usuario quiero que el archivo se guarde con su metadata en la base de datos para que los datos permanezcan en la aplicación.
 
 ### Hazel
 
