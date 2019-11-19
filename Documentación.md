@@ -120,11 +120,7 @@ Yo como administrador quiero que el web application sea con Apache Httpd para in
 
 Yo como administrador quiero un sistema de login para los usuarios para tener una buena experiencia de usuario VISUAL.
 
-Yo como administrador quiero que la interfaz gráfica se utilice los componentes de material UI de Google para React.
-
 Yo como usuario quiero que el microservicio de compresión se ejecute en un Spring Boot para que se utilice la mínima cantidad de recursos.
-
-Yo como administrador quiero que el microservicio de compresión se le envié un stream de datos para que lo retorne comprimido.
 
 Yo como administrador quiero que la compresión del stream de datos sea realizada con por el algoritmo de Huffman para la compresión sin perdida de datos. 
 
