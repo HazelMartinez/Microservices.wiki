@@ -158,6 +158,9 @@ Yo como administrador quiero que la aplicación web se comunique con el componen
 
 Yo como administrador quiero que el DockerFile de MySQL debe de especificar un script para ejecutar los DDLs para crear la estructura de la base de datos 
 
+
+![](https://github.com/HazelMartinez/Microservices/blob/master/node_course/Imagenes%20Documentacion/Gafricos.PNG)
+
 # Diseño
 
 ## Modelo de dominio
