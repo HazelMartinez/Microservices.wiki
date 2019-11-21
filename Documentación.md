@@ -110,7 +110,7 @@ Yo como administrador quiero que FileStorage API se componga de dos componentes:
 Yo como administrador quiero que el DockerFile de MySQL debe de especificar un script para ejecutar los DDLs para crear la estructura de la base de datos.
 
 
-## Descomposición de cada user story en tareas.
+# Descomposición de cada user story en tareas.
 ## Historia:  Yo como administrador quiero que el DockerFile de MySQL debe de especificar un script para ejecutar los DDLs para crear la estructura de la base de datos.
 
 ### Tareas
