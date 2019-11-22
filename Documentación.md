@@ -341,13 +341,12 @@ Yo como administrador quiero que el DockerFile de MySQL debe de especificar un s
 
 ## Descripción de las estructuras de datos desarrolladas.
 ### XML
-XML es un lenguaje estructurado que permite organizar datos, en el proyecto es utilizado para obtener la información de los usuarios, representa los datos de manera estructurada de modo que esta información sea procesada para realizar la validación y autenticación de los usuarios. 
+XML es un lenguaje estructurado que permite organizar datos, en el proyecto es utilizado para obtener la información de los usuarios.
+Este XML representa los datos de manera estructurada de modo que esta información sea procesada para realizar la validación y autenticación de los usuarios. 
 
-### Lista Enlazada
-Lista utilizada para guardar todos los datos en la base de datos para mostrarlo.
-
-
-
+### Lista Enlazada simple 
+Esta lista se basa en que cada nodo (elemento) contiene un único enlace que lo conecta al nodo siguiente o nodo sucesor. 
+Es utilizada para guardar todos los datos en la base de datos para mostrarlo.
 
 ## Descripción de los algoritmos desarrollados. 
 
