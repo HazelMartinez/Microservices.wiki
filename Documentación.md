@@ -331,9 +331,9 @@ Yo como administrador quiero que el DockerFile de MySQL debe de especificar un s
 # Diseño
 
 ## Modelo de dominio
-
+![](https://github.com/HazelMartinez/Microservices/blob/master/node_course/Imagenes%20Documentacion/modelo_dominio.jpg)
 ## Diagrama de clases
-
+![](https://github.com/HazelMartinez/Microservices/blob/master/node_course/Imagenes%20Documentacion/Diagrama_Clases.jpg)
 ## Diagrama de arquitectura
 ![](https://github.com/HazelMartinez/Microservices/blob/master/node_course/Imagenes%20Documentacion/Diagrama%20arqu%20(2).png)
 
