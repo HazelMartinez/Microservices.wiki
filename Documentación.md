@@ -352,4 +352,5 @@ Ver en Issues
 Definir cada semana un punto de revisión, para ver los avances de cada colaborador.
 Unir las cosas con tiempo.
 Realizar los consejos del profesor sobre el manejo del trabajo en grupo. 
+Trabajar en la comunicación. 
 
