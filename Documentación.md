@@ -344,6 +344,12 @@ Yo como administrador quiero que el DockerFile de MySQL debe de especificar un s
 ## Descripción de los algoritmos desarrollados. 
 
 ## Problemas encontrados en forma de bugs de github.
-Ver en el project managment 
+
+Ver en Issues
 
 ## Lecciones aprendidas. 
+
+Definir cada semana un punto de revisión, para ver los avances de cada colaborador.
+Unir las cosas con tiempo.
+Realizar los consejos del profesor sobre el manejo del trabajo en grupo. 
+
