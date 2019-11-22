@@ -332,11 +332,7 @@ Yo como administrador quiero que el DockerFile de MySQL debe de especificar un s
 
 ## Modelo de dominio
 
-![](https://github.com/HazelMartinez/Microservices/blob/master/node_course/Imagenes%20Documentacion/modelo_dominio.jpg)
-
 ## Diagrama de clases
-
-![](https://github.com/HazelMartinez/Microservices/blob/master/node_course/Imagenes%20Documentacion/Diagrama_Clases.jpg)
 
 ## Diagrama de arquitectura
 ![](https://github.com/HazelMartinez/Microservices/blob/master/node_course/Imagenes%20Documentacion/Diagrama%20arqu%20(2).png)
@@ -345,7 +341,23 @@ Yo como administrador quiero que el DockerFile de MySQL debe de especificar un s
 
 ## Descripción de las estructuras de datos desarrolladas.
 
+
+
+
+
 ## Descripción de los algoritmos desarrollados. 
+
+### Algoritmo de compresion de huffman
+
+Este  algoritmo comprime un entrda de texto creando un archivo que contiene un diccionario con lo caracteres y los valores de 1 y 0; y el archivo ya convertido en la cadena de unos y ceros que esta cadena se convierten en bit y que despues se agrupan en bytes.
+
+
+### Base 64
+
+Para poder comprimir cuaquier archivo se utiliza codificacion base 64, donde primero se conviete el archivo en binario y este se codifica en esta base  y  el resultado se entrga al compresor de huffman para que este comprima la codifica en un diccionario de maximo 64 caracteres. Para obtener el archivo original se descodifica la cadena de texto. A parte la base 64 utiliza caracteres alfanumerico y dos adicionales.
+
+
+***
 
 ## Problemas encontrados en forma de bugs de github.
 
